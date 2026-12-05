@@ -32,14 +32,14 @@ A technology studio exploring and building products at the intersection of AI, c
 
 Current areas of exploration:
 
-- **[ScaleMesh Document Engine](https://github.com/LeadsFarmer/scalemesh-document-engine-oss)** — open-source document parsing experiments on Cloudflare Workers using WebAssembly, with AnyDoc and LiteParse integrations.
+- **[ParseFloe](https://github.com/LeadsFarmer/parsefloe)** — open-source document parsing experiments on Cloudflare Workers using WebAssembly, with AnyDoc and LiteParse integrations.
 - **Agentic workflows** — tool-enabled AI agents, Model Context Protocol (MCP) integrations and workflow automation.
 - **Commerce infrastructure** — headless storefronts, payments, fulfillment and analytics integrations.
 - **Formal reasoning** — experiments with Lean 4 and machine-verifiable mathematics.
 
 ## Open-source work
 
-### [ScaleMesh Document Engine](https://github.com/LeadsFarmer/scalemesh-document-engine-oss)
+### [ParseFloe](https://github.com/LeadsFarmer/parsefloe)
 
 An MIT-licensed integration layer for lightweight document parsing at the edge, including a document-to-Markdown Worker and an experimental PDF native-text extraction Worker. The repository includes source code, local development instructions, tests and build-only CI. OCR remains a research direction, not a completed feature. Contributions are welcome.
 
