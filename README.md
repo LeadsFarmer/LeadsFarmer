@@ -63,7 +63,7 @@ An MIT-licensed multi-engine document processing project with a live, free brows
 - Experimental local OCR with 17 language models and combinations of two (up to 20 scanned PDF pages). Browser smoke tests completed conversions in all 17 languages; recognition quality varies by script. [Language catalog and limitations](https://github.com/LeadsFarmer/parsefloe/blob/main/docs/ocr-languages.md).
 - Installable browser PWA with an opt-in offline asset pack; Chromium tests verify PDF, Docling CSV and English OCR with networking disabled. Docling uses the lightweight text-layer/Office converter, not its advanced layout models.
 - Independent Cloudflare Workers with deployment buttons, authenticated APIs and a reproducible benchmark; Worker OCR is not implemented.
-- Automated Chromium tests verify native PDF and CSV conversion (including Docling.rs), English OCR, automatic routing, mixed-file batches, ZIP contents, file-size checks and network restrictions before static-site deployment.
+- Automated Chromium tests verify native PDF and CSV conversion (including Docling.rs), OCR smoke tests in all 17 languages, bilingual conversion, automatic routing, mixed-file batches, ZIP contents, file-size checks and network restrictions before static-site deployment.
 
 [Source code](https://github.com/LeadsFarmer/parsefloe) · [Live website](https://leadsfarmer.github.io/parsefloe/) · [Deployment guide](https://github.com/LeadsFarmer/parsefloe/blob/main/docs/deploy.md). Contributions are welcome.
 
