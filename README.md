@@ -54,6 +54,7 @@ Current areas of exploration:
 An MIT-licensed multi-engine document processing project with a live, free browser converter and self-hostable Cloudflare Workers. [Try ParseFloe Online](https://leadsfarmer.github.io/parsefloe/online/) — no account, conversion API, or document upload required.
 
 - Smart Router selects AnyDoc, Docling.rs, LiteParse or local OCR using PDF inspection and parser fallbacks; decisions and warnings are recorded in JSON.
+- Reference-free extraction quality indicators, a conservative quality guard, and selectable multi-engine comparisons with local timing and word-overlap diagnostics. Scores are heuristic, not verified accuracy.
 - Browser-based WebAssembly processing of up to 20 files / 200 MiB per batch (50 MiB per file), with sequential conversion, individual results and ZIP exports including a manifest.
 - Experimental local OCR with Tesseract.js for scanned English and French PDFs (up to 20 pages).
 - Installable browser PWA with an opt-in offline asset pack; Chromium tests verify PDF, Docling CSV and English OCR with networking disabled. Docling uses the lightweight text-layer/Office converter, not its advanced layout models.
