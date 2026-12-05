@@ -32,7 +32,7 @@ A technology studio exploring and building products at the intersection of AI, c
 
 Current areas of exploration:
 
-- **[ParseFloe](https://github.com/LeadsFarmer/parsefloe)** — open-source document parsing experiments on Cloudflare Workers using WebAssembly, with AnyDoc and LiteParse integrations.
+- **[ParseFloe](https://github.com/LeadsFarmer/parsefloe)** — open-source document conversion and local OCR in the browser, plus self-hosted Cloudflare Workers using WebAssembly.
 - **Agentic workflows** — tool-enabled AI agents, Model Context Protocol (MCP) integrations and workflow automation.
 - **Commerce infrastructure** — headless storefronts, payments, fulfillment and analytics integrations.
 - **Formal reasoning** — experiments with Lean 4 and machine-verifiable mathematics.
@@ -41,7 +41,14 @@ Current areas of exploration:
 
 ### [ParseFloe](https://github.com/LeadsFarmer/parsefloe)
 
-An MIT-licensed integration layer for lightweight document parsing at the edge, including a document-to-Markdown Worker and an experimental PDF native-text extraction Worker. The repository includes source code, local development instructions, tests and build-only CI. OCR remains a research direction, not a completed feature. Contributions are welcome.
+An MIT-licensed document processing project with a live, free browser converter and self-hostable Cloudflare Workers. [Try ParseFloe Online](https://leadsfarmer.github.io/parsefloe/online/) — no account, conversion API, or document upload required.
+
+- Browser-based WebAssembly parsing with AnyDoc and LiteParse, a 50 MiB input limit, and Markdown, text and JSON exports.
+- Experimental local OCR with Tesseract.js for scanned English and French PDFs (up to 20 pages).
+- Independent Cloudflare Workers with deployment buttons, authenticated APIs and a reproducible benchmark; Worker OCR is not implemented.
+- Automated Chromium tests verify PDF conversion, English OCR, file-size checks and network restrictions before static-site deployment.
+
+[Source code](https://github.com/LeadsFarmer/parsefloe) · [Live website](https://leadsfarmer.github.io/parsefloe/) · [Deployment guide](https://github.com/LeadsFarmer/parsefloe/blob/main/docs/deploy.md). Contributions are welcome.
 
 ## Selected work
 
@@ -49,6 +56,7 @@ An MIT-licensed integration layer for lightweight document parsing at the edge, 
 | --- | --- |
 | [Leads Farmer](https://leads-farmer.com) | B2B SaaS, AI agents and lead intelligence |
 | [ScaleMesh](https://scalemesh.org) | Technology studio and product portfolio |
+| [ParseFloe Online](https://leadsfarmer.github.io/parsefloe/online/) | Open-source, on-device document conversion and experimental OCR |
 | [Crown Sport Nutrition France](https://crownnutrition.fr) | E-commerce implementation and integrations |
 
 Much of my commercial development takes place in private repositories. Public websites and open-source repositories are entry points to the products and projects I work on.
