@@ -51,12 +51,13 @@ Current areas of exploration:
 
 ### [ParseFloe](https://github.com/LeadsFarmer/parsefloe)
 
-An MIT-licensed document processing project with a live, free browser converter and self-hostable Cloudflare Workers. [Try ParseFloe Online](https://leadsfarmer.github.io/parsefloe/online/) — no account, conversion API, or document upload required.
+An MIT-licensed multi-engine document processing project with a live, free browser converter and self-hostable Cloudflare Workers. [Try ParseFloe Online](https://leadsfarmer.github.io/parsefloe/online/) — no account, conversion API, or document upload required.
 
-- Browser-based WebAssembly parsing with AnyDoc and LiteParse, a 50 MiB input limit, and Markdown, text and JSON exports.
+- Smart Router selects AnyDoc, LiteParse or local OCR using PDF inspection and parser fallbacks; decisions and warnings are recorded in JSON.
+- Browser-based WebAssembly processing of up to 20 files / 200 MiB per batch (50 MiB per file), with sequential conversion, individual results and ZIP exports including a manifest.
 - Experimental local OCR with Tesseract.js for scanned English and French PDFs (up to 20 pages).
 - Independent Cloudflare Workers with deployment buttons, authenticated APIs and a reproducible benchmark; Worker OCR is not implemented.
-- Automated Chromium tests verify PDF conversion, English OCR, file-size checks and network restrictions before static-site deployment.
+- Automated Chromium tests verify native PDF and CSV conversion, English OCR, automatic routing, mixed-file batches, ZIP contents, file-size checks and network restrictions before static-site deployment.
 
 [Source code](https://github.com/LeadsFarmer/parsefloe) · [Live website](https://leadsfarmer.github.io/parsefloe/) · [Deployment guide](https://github.com/LeadsFarmer/parsefloe/blob/main/docs/deploy.md). Contributions are welcome.
 
@@ -66,7 +67,7 @@ An MIT-licensed document processing project with a live, free browser converter 
 | --- | --- |
 | [Leads Farmer](https://leads-farmer.com) | B2B SaaS, AI agents and lead intelligence |
 | [ScaleMesh](https://scalemesh.org) | Technology studio and product portfolio |
-| [ParseFloe Online](https://leadsfarmer.github.io/parsefloe/online/) | Open-source, on-device document conversion and experimental OCR |
+| [ParseFloe Online](https://leadsfarmer.github.io/parsefloe/online/) | Open-source, on-device document orchestration, batch conversion and experimental OCR |
 | [Crown Sport Nutrition France](https://crownnutrition.fr) | E-commerce implementation and integrations |
 
 Much of my commercial development takes place in private repositories. Public websites and open-source repositories are entry points to the products and projects I work on.
