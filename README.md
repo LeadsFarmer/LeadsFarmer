@@ -32,10 +32,16 @@ A technology studio exploring and building products at the intersection of AI, c
 
 Current areas of exploration:
 
-- **Document intelligence** — lightweight document parsing, OCR and structured extraction.
+- **[ScaleMesh Document Engine](https://github.com/LeadsFarmer/scalemesh-document-engine-oss)** — open-source document parsing experiments on Cloudflare Workers using WebAssembly, with AnyDoc and LiteParse integrations.
 - **Agentic workflows** — tool-enabled AI agents, Model Context Protocol (MCP) integrations and workflow automation.
 - **Commerce infrastructure** — headless storefronts, payments, fulfillment and analytics integrations.
 - **Formal reasoning** — experiments with Lean 4 and machine-verifiable mathematics.
+
+## Open-source work
+
+### [ScaleMesh Document Engine](https://github.com/LeadsFarmer/scalemesh-document-engine-oss)
+
+An MIT-licensed integration layer for lightweight document parsing at the edge, including a document-to-Markdown Worker and an experimental PDF native-text extraction Worker. The repository includes source code, local development instructions, tests and build-only CI. OCR remains a research direction, not a completed feature. Contributions are welcome.
 
 ## Selected work
 
@@ -45,7 +51,7 @@ Current areas of exploration:
 | [ScaleMesh](https://scalemesh.org) | Technology studio and product portfolio |
 | [Crown Sport Nutrition France](https://crownnutrition.fr) | E-commerce implementation and integrations |
 
-Much of my commercial development takes place in private repositories. These public websites are entry points to the products and projects I work on.
+Much of my commercial development takes place in private repositories. Public websites and open-source repositories are entry points to the products and projects I work on.
 
 ## Technologies I work with
 
