@@ -1,3 +1,13 @@
+<p align="center">
+  <a href="https://leads-farmer.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/leads-farmer-logo-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/leads-farmer-logo-light.svg">
+      <img src="assets/leads-farmer-logo-light.svg" alt="Leads Farmer" width="320">
+    </picture>
+  </a>
+</p>
+
 # Hi, I'm Hichem 👋
 
 **Founder & builder · AI-powered products, autonomous agents and business infrastructure**
